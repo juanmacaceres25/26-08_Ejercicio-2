@@ -1,0 +1,19 @@
+body{
+    background-color: beige;
+    text-align: center;
+}
+
+h1{
+    text-transform: uppercase;
+    color: brown;
+    text-decoration: underline;
+}
+
+h2{
+    text-transform: capitalize;
+    color: lightcoral;
+}
+
+p{
+    text-decoration: underline;
+}
